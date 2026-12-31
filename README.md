@@ -6,7 +6,7 @@
 
 ## 安装与更新
 
-从 [最新正式版](https://github.com/wdnmdwdnmdwdnmd/DuSomeRig/releases/latest) 下载 Windows x64 压缩包，完整解压到新目录后运行 DuSomeRig.exe。请保留 runtime075 文件夹。
+从 [最新正式版](https://github.com/67FenYuanDu/DuSomeRig/releases/latest) 下载 Windows x64 压缩包，完整解压到新目录后运行 DuSomeRig.exe。请保留 runtime075 文件夹。
 
 从 v1.19 起，启动时会向 GitHub 查询最新正式版。点击顶部「更新公告」或设置中的「检查更新」可手动查询。新版本的发布说明就是客户端公告。
 
